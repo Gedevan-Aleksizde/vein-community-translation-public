@@ -36,7 +36,7 @@ Nexusのアカウントを既に作っているならNexusからダウンロー�
 
 1. 自分へ編集したPOファイルか, Crowdin からダウンロードしたファイルを,  `<STORAGEDIR>\fromcrowdin\<VERSION>\<LANG>\*.po` に配置する
 2. `uv run python/po2csv.py` を実行して更新された翻訳文を変換する.
-3.  `bin\update-licres.bat` を実行して翻訳を反映したLOCRESファイルを作成する
+3.  `bin\update-locres.bat` を実行して翻訳を反映したLOCRESファイルを作成する
 4.  `bin\pack.bat` を実行する
 
 
